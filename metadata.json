@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: World Core Processor",
+  "description": "An immersive multi-screen interactive music show where learning difficulties and emotions are transformed into a living network of evolving light and sound.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
